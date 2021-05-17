@@ -118,8 +118,89 @@ Tijdens het maken van de applicatie is het handig om verschillende stakeholders 
 ||- Laatste dingen bouwen + testen||
 ||- Laatste dubbel check of alles gedaan is||
 
+### Informatie die de lezers nodig hebben
+Alle informatie die de lezers nodig hebben, die kunnen die informatie [hier]() vinden
+
+## Concept aanscherpen
+Hier vertellen wij het een en ander wat ons opvalt aan het bestaande prototype en wat ons lijkt te kunnen verbeteren. Met kritische blik
+
+* start page: loader overbodig
+* interactie: teruggaan naar vorige pagina, (swipe?) bolletjes klikken?
+* ‘inloggen’ ipv ‘starten
+* registratie
+    * progressive disclosure
+    * animatie: blad erbij bij het verdere aanmaken van acc
+    * terug pijltje onduidelijk
+    * gender: te makkelijk. Misschien iets dat meer past bij huisstijl
+    * type kanker: ‘overig’ op het einde.
+    * wat is memoji®?
+    * height van tekstballon langer maken. Lijkt klein
+* home
+    * skip ik onboarding als ik niet op ‘start uitleg’ klik?
+    * wat is zoeklens? waar moet ik mn input zetten? feedback mist. Lens moet niet ingekleurt zijn.
+
+* thema
+    * iframe link openen
+* buddy
+    * filter locatie logisch
+    * profile vragen alleen te maken bij “profiel”, niet bij “registratie”
+    * eerst naar chat wnr je op bericht klikt, dan het type venster
+* chat
+    * 1’tje onderaan weg wanneer verzoek is ingediend
+    * wat doet 3 points rechtsboven in chatverzoek?
+* profiel
+    * huisstijl blijft hetzelfde, ook al is backgroundcolor van profile image anders
+    * wat is ‘onco specifiek’ → bestaat niet? → ‘ziekte-specifiek’
+    * waar kan ik mijn account verwijderen? Extra knop onder “uitloggen” met extra nadruk?
+    * eigen ingeving bij profielvragen?
+
+
+## Plan van Aanpak
+Hier vertellen wij hoe wij dit project gaan aanpakken, en hoe de communicatielijnen gaan lopen in de komende weken.
+
+### Communicatie met opdrachtgever
+De communicatie met de opdrachtgever zou plaats vinden in Discord, hierin kunnen de studenten meteen een gerichte vraag stellen aan de opdrachtgever als zij die hebben. Ook kunnen de andere studenten de vraag zien en het antwoord, hiermee voorkomen we dubbele vragen wat voor de opdrachtgever ook minder tijd in beslag neemt.
+
+### Communicatie met elkaar
+De communicatie met elkaar zou voornamelijk bestaan uit Discord & github, met deze tools kunnen we elkaar benaderen/spreken, Discord zou gebruikt worden voor het overleggen of code issues hiermee kunnen we voorkomen dat we vastlopen op een bepaald stuk voor gedurende tijd.
+
+Github zou voornamelijk gebruikt worden om ‘issues’ in te schieten, hiermee krijgen we een beter beeld over wat er nog gedaan moet worden, en waar eventueel nog een aanpassing nodig is (bug, extra toevoeging etc.)
+
+
+### Afspraken die gemaakt zijn voor het project
+Elke dag een ochtend meeting die om 9:30 gaat beginnen, en om 17.00 een andere meeting, hiermee kunnen we elkaar peilen van hoe ver iemand is of waar hij/zij tegen aan denkt te gaan lopen, hiermee proberen we te voorkomen dat we eigenlijk geen idee hebben wat de andere persoon aan het doen is of hoe ver de persoon met een bepaalde feature is.
+
+### Werkomgeving
+* git
+* GitHub
+
+
+### Code conventies
+* beschrijvende functie -en variabele namen
+* functies voorzien van beschrijving (comments) van wat meekrijgen (parameters), wat ze doen en wat ze teruggeven (returnen)
+* arrow of regular functions?
+* ES 6 modules
+* Prettier linting file
+   * semicolon
+   * 2 quotes
+   * 2 Tabs
 
 
 
+## User scenario’s
+Als gebruiker, wil ik informatie over relevante thema’s, zodat ik weet wat ik kan verwachten     na afloop van het behandelingstraject.
+
+Als gebruiker, wil ik 1 op 1 contact met lotgenoten, zodat ik kan reflecteren op mijn ervaringen en mijn copingstrategieën kan versterken.
+
+## Customer Journey
+## Huidig scenario
+De reis waar Leo doorheen gaat in de huidige probleemsituatie.
+
+<img src="https://gblobscdn.gitbook.com/assets%2F-MG3htyhpO39Es59vh5R%2F-MQvdsrVB3iLEqEXvqhn%2F-MQveQgI_ew68GBXH1ES%2FCustomer-Journey-Voor.png?alt=media&token=201e04b5-eeed-44f9-82db-1f913e4b25e6" />
+
+## Ideaal scenario
+De reis waar Lea doorheen gaat met behulp van Bloom.
+
+<img src="https://gblobscdn.gitbook.com/assets%2F-MG3htyhpO39Es59vh5R%2F-MQvdsrVB3iLEqEXvqhn%2F-MQveTzHJPLogxZyVqeX%2FCustomer-Journey-Na.png?alt=media&token=0e725eb2-c16f-440e-a87e-f32c0d13e328" />
 
  
