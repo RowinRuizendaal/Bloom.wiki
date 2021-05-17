@@ -31,24 +31,7 @@ subvraag:	Welke oplossingen zijn er al?
 
 Beantwoording [subvragen]()
 
-## MoSCoW
 
-### Must haves:
-Het kunnen inloggen & registreren van gebruikers
-Het vinden van een buddy (matching op basis van het soort kanker)
-Kunnen chatten met andere gebruikers
-Vinden van informatie (thema’s)
-De gebruikers tips/hulp geven bij bepaalde emoties (angst, relatie, somberheid etc.)
-
-### Should haves:
-Het koppelen van een bitmoji/initialen aan je profiel
-De app toegankelijk maken voor elk device
-
-
-### Won’t haves:
-Het maken van een CMS systeem waar alle informatie van de thema’s te vinden is
-Het gebruik van een API om al d content te managen
-2-step verificatie
 
 ## Welke middelen zijn er beschikbaar?
 Bij het maken van deze applicatie zijn er de volgende middelen beschikbaar:
@@ -71,7 +54,7 @@ Tijdens het maken van de applicatie is het handig om verschillende stakeholders 
 * Arbo arts
 * Fysiotherapeut
 
-### Prive omstandigheden
+### Privé omstandigheden
 * Directe omgeving
 * Vrienden
 * Partner
@@ -89,34 +72,7 @@ Tijdens het maken van de applicatie is het handig om verschillende stakeholders 
 * Bestaanden oplossingen
 * Patiënten in remissie
 
-## Planning
-|   | Taken  |Deadlines/opleveringen|
-|---|---|---|
-| Week 1| - Debriefing|- Debriefing|
-|   | - MoSCoW inventarisatie|- 21 mei: 1e prototype|
-|   | - Concept aanscherpen (bv Micro-Interacties)||
-|   | -  PvA||
-|   | -  user scenarios (kritiek?)||
-|   | - customer journey (kritiek?)||
-|Week 2|---
-||---
-||- Feedback verwerken 1e prototype|4 juni: 3e prototype|
-||- Verder bouwen|- 28 mei: 2e prototype|
-||- userStories/kernFunctionaliteiten af
-||- Prototype testen||
-|Week 3|- Feedback verwerken 2e prototype|- 4 juni: 3e prototype|
-||- Verder bouwen|- 28 mei: 2e prototype|
-||- userStories/kernFunctionaliteiten af
-||- Prototype testen||
-|Week 4|- Feedback verwerken 3e prototype|- 11 juni: 4e prototype|
-||- Verder bouwen|- 28 mei: 2e prototype||
-||- extra (coole) features (zoals bitmoji)||
-||- Prototype testen||
-||- Check of alles erin zit ||
-|Week 5|- Feedback verwerken 4e prototype|- 17 juni: Presentatie opdrachtgever|
-||- Verder bouwen|- 28 mei: 2e prototype|- 18 juni: Beoordeling docent|
-||- Laatste dingen bouwen + testen||
-||- Laatste dubbel check of alles gedaan is||
+
 
 ### Informatie die de lezers nodig hebben
 Alle informatie die de lezers nodig hebben, die kunnen die informatie [hier]() vinden
