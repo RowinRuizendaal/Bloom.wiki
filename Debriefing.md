@@ -194,7 +194,7 @@ Als gebruiker, wil ik 1 op 1 contact met lotgenoten, zodat ik kan reflecteren op
 
 ## Customer Journey
 ## Huidig scenario
-De reis waar Leo doorheen gaat in de huidige probleemsituatie.
+De reis waar Lea doorheen gaat in de huidige probleemsituatie.
 
 <img src="https://gblobscdn.gitbook.com/assets%2F-MG3htyhpO39Es59vh5R%2F-MQvdsrVB3iLEqEXvqhn%2F-MQveQgI_ew68GBXH1ES%2FCustomer-Journey-Voor.png?alt=media&token=201e04b5-eeed-44f9-82db-1f913e4b25e6" />
 
