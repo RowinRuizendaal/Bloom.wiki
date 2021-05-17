@@ -1,0 +1,1 @@
+Meesterproef, _Minor Web Design & Development_ | a project of [@RowinRuizendaal](https://github.com/RowinRuizendaal) & [@ralfz123](https://github.com/ralfz123)
