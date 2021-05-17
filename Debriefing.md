@@ -1,16 +1,3 @@
-
-
-
-
-## Welke middelen zijn er beschikbaar?
-Bij het maken van deze applicatie zijn er de volgende middelen beschikbaar:
-
-- Een discord groep (met de opdrachtgever en de studenten),
-- Een git omgeving,
-- Een ‘Trello’ (projects) omgeving om goed overzicht te kunnen houden,
-- Verschillende digitale prototype(s) (Adobe XD)
-- Een Uitgebreide product biografie
-
 ## Stakeholders
 Tijdens het maken van de applicatie is het handig om verschillende stakeholders in gedachten te houden, deze stakeholders vormen namelijk een geheel voor wie wij ook rekeningen moeten houden voor het maken, deze stakeholder zijn als volgt:
 
@@ -94,6 +81,20 @@ Github zou voornamelijk gebruikt worden om ‘issues’ in te schieten, hiermee 
 
 ### Afspraken die gemaakt zijn voor het project
 Elke dag een ochtend meeting die om 9:30 gaat beginnen, en om 17.00 een andere meeting, hiermee kunnen we elkaar peilen van hoe ver iemand is of waar hij/zij tegen aan denkt te gaan lopen, hiermee proberen we te voorkomen dat we eigenlijk geen idee hebben wat de andere persoon aan het doen is of hoe ver de persoon met een bepaalde feature is.
+
+
+
+
+
+## Welke middelen zijn er beschikbaar?
+Bij het maken van deze applicatie zijn er de volgende middelen beschikbaar:
+
+- Een discord groep (met de opdrachtgever en de studenten),
+- Een git omgeving,
+- Een ‘Trello’ (projects) omgeving om goed overzicht te kunnen houden,
+- Verschillende digitale prototype(s) (Adobe XD)
+- Een Uitgebreide product biografie
+
 
 ### Werkomgeving
 * git
