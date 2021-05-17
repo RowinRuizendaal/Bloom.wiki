@@ -7,11 +7,8 @@
 |   | -  PvA||
 |   | -  user scenarios (kritiek?)||
 |   | - customer journey (kritiek?)||
-|Week 2|---
-||---
-||- Feedback verwerken 1e prototype|4 juni: 3e prototype|
-||- Verder bouwen|- 28 mei: 2e prototype|
-||- userStories/kernFunctionaliteiten af
+|Week 2|- Verder bouwen|- Feedback verwerken 1e prototype|4 juni: 3e prototype|
+||- userStories/kernFunctionaliteiten af|- 28 mei: 2e prototype|
 ||- Prototype testen||
 |Week 3|- Feedback verwerken 2e prototype|- 4 juni: 3e prototype|
 ||- Verder bouwen|- 28 mei: 2e prototype|
