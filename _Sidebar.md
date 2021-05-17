@@ -1,7 +1,7 @@
 ## Table of Contents
-- [Intro](https://github.com/RowinRuizendaal/Bloom/wiki)
 
-### [Debriefing 📄]
+### Debriefing 📄
+- [Intro](https://github.com/RowinRuizendaal/Bloom/wiki)
 - [MoSCoW 🤓](https://github.com/RowinRuizendaal/Bloom/wiki/MoSCoW)
 - [Customer Journey 📊](https://github.com/RowinRuizendaal/Bloom/wiki/Customer-Journey)
 - [Planning 📆](https://github.com/RowinRuizendaal/Bloom/wiki/Planning)
