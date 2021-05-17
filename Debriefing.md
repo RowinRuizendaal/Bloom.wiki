@@ -1,13 +1,4 @@
-## Het briefingsproces
-Zoals eerder benoemd, heeft de opdrachtgever research gedaan. Deze research heeft zij gedaan met [kanker.nl]() & [LangeLand Ziekenhuis Zoetermeer](). Ze heeft haar hele proces bijgehouden op: [Gitbook](). Hierin kunnen wij dus een kijkje nemen naar het proces die de opdrachtgever gedaan heeft. Op basis hiervan kunnen wij ook een beter beeld krijgen van het hele proces.
 
-## Welke problemen worden er door de doelgroep ervaren?
-subvraag:	Waar lopen zij het hardst tegenaan?
-subvraag: 	Op welke vlakken is er wel, of juist geen begeleiding?
-subvraag: 	Wat zijn de pijnpunten van de doelgroep?
-subvraag:	Welke oplossingen zijn er al?
-
-Beantwoording [subvragen]()
 
 
 
