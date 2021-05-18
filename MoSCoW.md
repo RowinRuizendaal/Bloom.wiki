@@ -16,3 +16,4 @@
 - Het maken van een CMS systeem waar alle informatie van de thema’s te vinden is
 - Het gebruik van een API om al d content te managen
 - 2-step verificatie
+- Hashing passwords 
