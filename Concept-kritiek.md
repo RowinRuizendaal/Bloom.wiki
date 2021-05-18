@@ -12,7 +12,9 @@ Hier vertellen wij het een en ander wat ons opvalt aan het bestaande prototype e
 
 ## registratie
 * progressive disclosure
+> Nice :)
 * animatie: blad erbij bij het verdere aanmaken van acc
+> Nice :)
 * terug pijltje onduidelijk
 >Het terug pijltje bovenaan is onduidelijk. Deze zal anders vormgegeven worden. Denk aan links onderaan bijvoorbeeld.
 * gender: te makkelijk. Misschien iets dat meer past bij huisstijl
@@ -49,7 +51,7 @@ Hier vertellen wij het een en ander wat ons opvalt aan het bestaande prototype e
 
 ## profiel
 * huisstijl blijft hetzelfde, ook al is backgroundcolor van profile image anders
-> Zoals het zegt.
+> De huisstijl moet consistent zijn, ook bij iedere profiel.
 
 * wat is ‘onco specifiek’ → bestaat niet? → ‘ziekte-specifiek’
 >Wij kwamen er niet achter wat onco-specifiek is, wellicht is dit een jargon term die ons niet bekend is, maar we twijfelde daarom aan de naamgeving van de header of deze wel specifiek en helder is om te begrijpen, omdat we nog niet specifiek weten wat het woord precies inhoudt hebben we hier nog geen vervanging voor, maar we willen deze wel graag veranderen.
