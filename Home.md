@@ -24,9 +24,9 @@ Aan ons is de opdracht om het bestaande online prototype [Adobe XD](https://adob
 Zoals eerder benoemd, heeft de opdrachtgever research gedaan. Deze research heeft zij gedaan met [kanker.nl](https://kanker.nl) & [LangeLand Ziekenhuis Zoetermeer](https://www.langeland.nl/). Ze heeft haar hele proces bijgehouden op: [Gitbook](https://bloom-5.gitbook.io/afstudeerproject/). Hierin kunnen wij dus een kijkje nemen naar het proces die de opdrachtgever gedaan heeft. Op basis hiervan kunnen wij ook een beter beeld krijgen van het hele proces.
 
 ## Welke problemen worden er door de doelgroep ervaren?
-subvraag:	Waar lopen zij het hardst tegenaan?
-subvraag: 	Op welke vlakken is er wel, of juist geen begeleiding?
-subvraag: 	Wat zijn de pijnpunten van de doelgroep?
-subvraag:	Welke oplossingen zijn er al?
+- subvraag:	Waar lopen zij het hardst tegenaan?
+- subvraag: 	Op welke vlakken is er wel, of juist geen begeleiding?
+- subvraag: 	Wat zijn de pijnpunten van de doelgroep?
+- subvraag:	Welke oplossingen zijn er al?
 
 Beantwoording [subvragen](https://bloom-5.gitbook.io/afstudeerproject/deelvragen)
