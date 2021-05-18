@@ -31,7 +31,7 @@ Hier vertellen wij het een en ander wat ons opvalt aan het bestaande prototype e
     * wat is zoeklens? waar moet ik mn input zetten? feedback mist. Lens moet niet ingekleurt zijn.
 >Het zoekveld op het beginscherm was voor ons niet meteen duidelijk dat het om een  zoekveld ging, omdat er geen icoon instond, het was een rond bolletje, hierdoor was het dus niet duidelijk dat deze interactie beschikbaar was, wij willen dit gaan oplossen door het bijvoorbeeld duidelijker te maken mbv een icoon, animatie of meenemen in de zero-state
 
-* thema
+## thema
     * iframe link openen
 >Er wordt gebruikt gemaakt van externe (?) links bij de thema’s bij de koppen: hulp/tips, omdat we er niet op kunnen klikken om te zien waar het naartoe ging, hadden wij het idee het het zou leiden naar een externe website waar je de informatie kan opzoeken. Als die informatie hetzelfde is kan het misschien aantrekkelijker zijn om er een soort uitklap systeem van te maken waarin de gebruikers de informatie te zien krijgen dus de basis, en als ze geïnteresseerd zijn de volledige pagina te open.
 
@@ -49,6 +49,7 @@ Hier vertellen wij het een en ander wat ons opvalt aan het bestaande prototype e
 
 ## profiel
     * huisstijl blijft hetzelfde, ook al is backgroundcolor van profile image anders
+> Zoals het zegt.
     * wat is ‘onco specifiek’ → bestaat niet? → ‘ziekte-specifiek’
 >Wij kwamen er niet achter wat onco-specifiek is, wellicht is dit een jargon term die ons niet bekend is, maar we twijfelde daarom aan de naamgeving van de header of deze wel specifiek en helder is om te begrijpen, omdat we nog niet specifiek weten wat het woord precies inhoudt hebben we hier nog geen vervanging voor, maar we willen deze wel graag veranderen.
     * waar kan ik mijn account verwijderen? Extra knop onder “uitloggen” met extra nadruk?
