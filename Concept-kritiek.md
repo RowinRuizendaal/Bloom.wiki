@@ -27,6 +27,7 @@ Hier vertellen wij het een en ander wat ons opvalt aan het bestaande prototype e
 
 ## home
     * skip ik onboarding als ik niet op ‘start uitleg’ klik?
+>Voor ons was het niet duidelijk zodra je niet op start uitleg drukt of je dan meteen de onboarding process overslaat, en dus meteen naar het index scherm gaat of dat je juist wel door het process heen gaat van onboarding.
     * wat is zoeklens? waar moet ik mn input zetten? feedback mist. Lens moet niet ingekleurt zijn.
 >Het zoekveld op het beginscherm was voor ons niet meteen duidelijk dat het om een  zoekveld ging, omdat er geen icoon instond, het was een rond bolletje, hierdoor was het dus niet duidelijk dat deze interactie beschikbaar was, wij willen dit gaan oplossen door het bijvoorbeeld duidelijker te maken mbv een icoon, animatie of meenemen in de zero-state
 
